@@ -1,0 +1,83 @@
+/* General Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: url('images/resort-bg.webp') no-repeat center center fixed;
+  background-size: cover;
+  color: rgb(3, 247, 3);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Center Container */
+.container {
+  background-color: rgba(153, 151, 151, 0.95);
+  padding: 30px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+/* Form Styling */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+form input,
+form select,
+form button {
+  width: 90%;
+  max-width: 400px;
+  margin: 10px 0;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background-color: #03f53b;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #218838;
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: white;
+  text-align: center;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 15px;
+}
+
+th {
+  background-color: black;
+  color: white;
+}
+
+/* Heading */
+h1, h2 {
+  color: white;
+  margin-bottom: 20px;
+}
